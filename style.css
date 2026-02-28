@@ -6,3 +6,4 @@ h1 {
     color: #333;
 }
 `r`nfooter {`r`n    background-color: #333;`r`n    color: white;`r`n    text-align: center;`r`n    padding: 20px;`r`n}
+`r`nnav ul {`r`n    list-style: none;`r`n    background-color: #333;`r`n    padding: 10px;`r`n}`r`nnav li {`r`n    display: inline;`r`n    margin: 0 15px;`r`n}`r`nnav a {`r`n    color: white;`r`n    text-decoration: none;`r`n}
